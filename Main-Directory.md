@@ -6,6 +6,7 @@ Here, you'll see how your Azrael main directory should look like. You'll know in
 - log
 - message_log
 - files
+- mysql
 
 #### Files
 - Azrael.jar
@@ -25,6 +26,9 @@ If enabled in the config.ini file, it will log every written message that the bo
 
 ### files
 This folder contains various ressources for the Bot such as images for specific commands or actions. For example pictures to display pugs or cats, various pictures needed for the ranking system and much more that is still needed to develop further before it can be used.
+
+### mysql
+Contains three sql files needed for setting up the MySQL databases. The databases are named the same as the files. Check the MySQL wiki page on how to set up your MySQL Server on Windows as easy as possible. 
 
 ### Azrael.jar
 Main file to launch the Bot. By newer Bot versions, only replace this file. 
