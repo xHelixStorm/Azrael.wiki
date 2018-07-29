@@ -19,3 +19,15 @@ The temp directory will contain temporary filee that will be detached from used 
 
 ### log
 On each Bot start up, a log file will be created named log with the current program start time. In there, actions such as mute and bot errors will be logged. The path to the log file is fixed and can't be changed.
+
+### message_log
+If enabled in the config.ini file, it will log every written message that the bot can see from a textchannel into a file named exactly the same as the textchannel. Every message log will receive a timestamp and the name of who wrote the message into the textchannel. Edits are excluded from logs!
+
+### files
+This folder contains various ressources for the Bot such as images for specific commands or actions. For example pictures to display pugs or cats, various pictures needed for the ranking system and much more that is still needed to develop further before it can be used.
+
+### Azrael.jar
+Main file to launch the Bot. By newer Bot versions, only replace this file. 
+
+### config.ini
+Enable or disable commands, set thumbnails for various actions, insert your MySQL credentials and much more. Check the [Config.ini](https://github.com/xHelixStorm/Azrael/wiki/Config.ini) wiki page for more information.
