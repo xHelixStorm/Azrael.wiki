@@ -1,16 +1,6 @@
 Here, you'll see how your Azrael main directory should look like. You'll know in case anything is missing.
 
-#### Directories
-- scripts
-- temp
-- log
-- message_log
-- files
-- mysql
-
-#### Files
-- Azrael.jar
-- config.ini
+![](https://i.imgur.com/ldHJleZ.jpg)
 
 ### scripts
 Contains two files named **restart.sh** and **restart.bat**. Both files contain one command to restart the Azrael Bot, if tge reboot command has been used. Which of the files will be called depends on the operating system. Linux will automatically use restart.sh and Windows will use restart.bat
