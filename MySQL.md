@@ -52,4 +52,11 @@ This tables get used only, if the ranking system has been enabled with a command
 - **shop-content**: This table contains all available items in the shop, with their prize and their item category that can be displayed by using the shop command. 
 - **skin_type**: This table contains all available item types for the shop-content table. 
 - **users**: This table starts empty. After enabling the ranking system, all users should be registered via command into the table. This table will then contain all users with their current skins that they are using. 
-- **user-details**: This table starts empty. This table will contain information of a user such as the current level of the user, the current experience points, the rank up experience points that are needed to level up, the total collected experience points, the owning currency and the last unlocked role id. The role id will be used to re assign the user with that role in case the user leaves and rejoins the server or got muted. 
+- **user-details**: This table starts empty. This table will contain information of a user such as the current level of the user, the current experience points, the rank up experience points that are needed to level up, the total collected experience points, the owning currency and the last unlocked role id. The role id will be used to re assign the user with that role in case the user leaves and rejoins the server or got muted.
+
+#### DiscordRoles
+![](https://i.imgur.com/zDRxr4A.jpg) 
+
+- **guilds**: This table starts empty. It will be filled automatically when the Bot joins a server while running. It will contain the server name and the server id. 
+- **roles**: This table starts empty. It will contain roles of one or multiple servers with a specific hierarchic role. For example administrator, moderator, bot and so on. It's also possible to set a mute role. It can be either filled manually or by command.
+- **role_category**: This table contains all possible categories for a role being registered for the roles table.
