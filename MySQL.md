@@ -53,6 +53,7 @@ This tables get used only, if the ranking system has been enabled with a command
 - **skin_type**: This table contains all available item types for the shop-content table. 
 - **users**: This table starts empty. After enabling the ranking system, all users should be registered via command into the table. This table will then contain all users with their current skins that they are using. 
 - **user-details**: This table starts empty. This table will contain information of a user such as the current level of the user, the current experience points, the rank up experience points that are needed to level up, the total collected experience points, the owning currency and the last unlocked role id. The role id will be used to re assign the user with that role in case the user leaves and rejoins the server or got muted.
+- **user-guild**: This table starts empty. This table will be used to disolay all servers where a user is in and where the Bot is in. Will be used to keep the gained level on all servere where the Bot is active. It will be filled automatically when a user joins the guild or when all users get registered. 
 
 #### DiscordRoles
 ![](https://i.imgur.com/zDRxr4A.jpg) 
