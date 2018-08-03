@@ -7,3 +7,5 @@ In here, everything from command to single functionality will be explained fully
 [Config.ini](https://github.com/xHelixStorm/Azrael/wiki/Config.ini): Learn on how to set up the config.ini file without missing out any functionality or needed setting.
 
 [MySQL](https://github.com/xHelixStorm/Azrael/wiki/MySQL): Learn about an easy way on how to set up your MySQL Server and learn what each table does or is meant for. 
+
+[Commands](https://github.com/xHelixStorm/Azrael/wiki/Commands): Learn everything about every available commands from the usage to purpose.
